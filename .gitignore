@@ -15,3 +15,8 @@ __pycache__/
 *.pyc
 familiar/portrait/src-tauri/target/
 familiar/portrait/ui/node_modules/
+
+# understand-anything plugin data (generated knowledge graphs)
+.ua/
+.understand-anything/
+.understandignore
